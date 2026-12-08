@@ -16,8 +16,8 @@ INSTALLED_APPS = [
     'django.contrib.messages',
     'django.contrib.staticfiles',
 
-    'corsheaders',
-    'api',
+    'corsheaders.apps.CorsHeadersConfig',
+    'api.apps.ApiConfig',
 ]
 
 
